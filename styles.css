@@ -1,0 +1,134 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #172033;
+  background: #f4f6fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 280px;
+  min-height: 100vh;
+  min-height: 100svh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: 1.25rem;
+}
+
+button {
+  font: inherit;
+}
+
+.game {
+  width: min(100%, 30rem);
+  padding: clamp(1.25rem, 5vw, 2.5rem);
+  border: 1px solid #e1e6f0;
+  border-radius: 1.5rem;
+  background: #fff;
+  box-shadow: 0 1.25rem 3.5rem rgb(26 39 68 / 10%);
+  text-align: center;
+}
+
+.game__header {
+  margin-bottom: 1.5rem;
+}
+
+.eyebrow {
+  margin: 0 0 0.5rem;
+  color: #596780;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 8vw, 2.75rem);
+  letter-spacing: -0.05em;
+}
+
+.game__status {
+  min-height: 1.5em;
+  margin: 0.75rem 0 0;
+  color: #4b5872;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(0.45rem, 2vw, 0.75rem);
+  width: min(100%, 24rem);
+  margin: 0 auto 1.5rem;
+}
+
+.board__cell {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  min-width: 0;
+  padding: 0;
+  border: 1px solid #dfe5f0;
+  border-radius: 1rem;
+  background: #f8f9fc;
+  color: #4f46e5;
+  cursor: pointer;
+  font-size: clamp(2.5rem, 15vw, 5rem);
+  font-weight: 750;
+  line-height: 1;
+  transition: background-color 140ms ease, border-color 140ms ease, transform 140ms ease;
+}
+
+.board__cell:not(:disabled):hover {
+  transform: translateY(-2px);
+  border-color: #9da5f2;
+  background: #f0f1ff;
+}
+
+.board__cell:disabled {
+  cursor: default;
+}
+
+.board__cell:focus-visible,
+.restart:focus-visible {
+  outline: 3px solid #4f46e5;
+  outline-offset: 3px;
+}
+
+.board__cell[data-mark="O"] {
+  color: #db5b38;
+}
+
+.restart {
+  min-height: 2.875rem;
+  padding: 0.7rem 1.25rem;
+  border: 0;
+  border-radius: 0.8rem;
+  background: #4f46e5;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 700;
+  transition: background-color 140ms ease, transform 140ms ease;
+}
+
+.restart:hover {
+  transform: translateY(-1px);
+  background: #3f37c9;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4f6fb">
+    <title>Tic-Tac-Toe</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="game">
+      <header class="game__header">
+        <p class="eyebrow">A little friendly competition</p>
+        <h1>Tic-Tac-Toe</h1>
+        <p id="game-status" class="game__status" role="status" aria-live="polite">X's turn</p>
+      </header>
+
+      <section class="board" aria-label="Game board">
+        <button class="board__cell" type="button" data-index="0" aria-label="Row 1, column 1, empty"></button>
+        <button class="board__cell" type="button" data-index="1" aria-label="Row 1, column 2, empty"></button>
+        <button class="board__cell" type="button" data-index="2" aria-label="Row 1, column 3, empty"></button>
+        <button class="board__cell" type="button" data-index="3" aria-label="Row 2, column 1, empty"></button>
+        <button class="board__cell" type="button" data-index="4" aria-label="Row 2, column 2, empty"></button>
+        <button class="board__cell" type="button" data-index="5" aria-label="Row 2, column 3, empty"></button>
+        <button class="board__cell" type="button" data-index="6" aria-label="Row 3, column 1, empty"></button>
+        <button class="board__cell" type="button" data-index="7" aria-label="Row 3, column 2, empty"></button>
+        <button class="board__cell" type="button" data-index="8" aria-label="Row 3, column 3, empty"></button>
+      </section>
+
+      <button id="restart" class="restart" type="button">Restart game</button>
+    </main>
+  </body>
+</html>
